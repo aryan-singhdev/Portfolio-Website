@@ -94,6 +94,7 @@ export const projects: Project[] = [
       'Upload a resume and get job openings from LinkedIn, Indeed, Naukri and more, ranked by how well they match your extracted skills.',
     tags: ['Python', 'Flask', 'SQLite', 'NLP'],
     image: '/images/project-jobmatch.png',
+    liveUrl: 'https://job-portal-easy-to-use.onrender.com/',
     repoUrl: 'https://github.com/aryan-singhdev/JOB-PORTAL---EASY-TO-USE',
   },
 ]
