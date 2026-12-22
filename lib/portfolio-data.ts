@@ -2,7 +2,7 @@ export const profile = {
   name: 'Aryan Singh',
   role: 'AI Engineer & Developer',
   location: 'Rajasthan, India',
-  email: 'your.email@example.com',
+  email: 'herosingh8107696744@gmail.com',
   github: 'https://github.com/aryan-singhdev',
   linkedin: 'https://www.linkedin.com/in/aryan-singh-9951a4319/',
   cvUrl: '/Aryan_Singh_Resume.pdf',
