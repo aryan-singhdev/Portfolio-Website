@@ -45,7 +45,7 @@ function ProjectCard({ project, i }: { project: Project; i: number }) {
           ))}
         </ul>
         <div className="mt-auto flex gap-3 pt-2">
-          {project.liveUrl ? (
+          {project.liveUrl && (
             <a
               href={project.liveUrl}
               target="_blank"
@@ -55,19 +55,16 @@ function ProjectCard({ project, i }: { project: Project; i: number }) {
               View Project
               <ArrowUpRight className="size-4" aria-hidden="true" />
             </a>
-          ) : (
-            <span
-              aria-disabled="true"
-              className="inline-flex flex-1 cursor-not-allowed items-center justify-center gap-2 border border-dashed border-border px-4 py-3 text-xs font-bold tracking-[0.2em] text-muted-foreground uppercase"
-            >
-              Coming Soon
-            </span>
           )}
           <a
             href={project.repoUrl}
             target="_blank"
             rel="noopener noreferrer"
-            className="inline-flex items-center justify-center gap-2 border border-border px-4 py-3 text-xs font-bold tracking-[0.2em] uppercase transition-colors hover:border-foreground"
+            className={`inline-flex items-center justify-center gap-2 border px-4 py-3 text-xs font-bold tracking-[0.2em] uppercase transition-colors ${
+              project.liveUrl
+                ? 'border-border hover:border-foreground'
+                : 'flex-1 border-foreground hover:border-primary hover:bg-primary hover:text-primary-foreground'
+            }`}
           >
             <Github className="size-4" aria-hidden="true" />
             GitHub
@@ -93,7 +90,7 @@ export function Projects() {
             workflows.
           </p>
         </Reveal>
-        <div className="grid gap-6 md:grid-cols-2 lg:grid-cols-3">
+        <div className="grid gap-6 md:grid-cols-2">
           {projects.map((p, i) => (
             <ProjectCard key={p.title} project={p} i={i} />
           ))}
