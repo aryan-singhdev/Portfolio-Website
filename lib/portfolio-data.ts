@@ -5,7 +5,7 @@ export const profile = {
   email: 'your.email@example.com',
   github: 'https://github.com/aryan-singhdev',
   linkedin: 'https://www.linkedin.com/in/aryan-singh-9951a4319/',
-  cvUrl: '/Aryan-Singh-CV.pdf',
+  cvUrl: '/Aryan_Singh_Resume.pdf',
 }
 
 export const navItems = [
