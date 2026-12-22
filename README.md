@@ -1,6 +1,6 @@
 Aryan Singh
 
-🌐 LIVE PORTFOLIO: Visit My Website
+🌐 LIVE PORTFOLIO: https://portfolio-website-3d-eight.vercel.app/
 
 About Me
 
@@ -63,7 +63,6 @@ AI Engineer Intern – TEN Tech Engine
 
 📫 Connect With Me
 
-* Portfolio: https://portfolio-website-3d-eight.vercel.app/
 * GitHub: https://github.com/aryan-singhdev
 * LinkedIn: https://www.linkedin.com/in/aryan-singh-9951a4319/
 
