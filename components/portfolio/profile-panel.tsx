@@ -1,8 +1,8 @@
 'use client'
 
 import { motion } from 'framer-motion'
-import { Download } from 'lucide-react'
 import { navItems, profile } from '@/lib/portfolio-data'
+import { DownloadCvButton } from './download-cv-button'
 
 const ease = [0.22, 1, 0.36, 1] as const
 
@@ -86,14 +86,7 @@ export function ProfilePanel() {
             </div>
           ))}
         </dl>
-        <a
-          href={profile.cvUrl}
-          download
-          className="group flex items-center justify-between bg-panel-foreground px-6 py-5 text-sm font-bold tracking-[0.25em] text-panel uppercase transition-colors hover:bg-primary hover:text-primary-foreground focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-panel-foreground"
-        >
-          Download CV
-          <Download className="size-5 transition-transform group-hover:translate-y-0.5" aria-hidden="true" />
-        </a>
+        <DownloadCvButton href={profile.cvUrl} fileName="Aryan_Singh_Resume.pdf" />
       </motion.div>
     </motion.aside>
   )

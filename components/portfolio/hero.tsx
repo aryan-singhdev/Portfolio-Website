@@ -64,29 +64,26 @@ export function Hero() {
           initial={{ opacity: 0, y: 60, clipPath: 'inset(100% 0% 0% 0%)' }}
           animate={{ opacity: 1, y: 0, clipPath: 'inset(0% 0% 0% 0%)' }}
           transition={{ duration: 1.4, delay: 0.5, ease }}
-          className="absolute bottom-0 left-1/2 z-10 h-[72%] w-[82vw] -translate-x-1/2 sm:w-[60vw] md:h-[80%] lg:w-[34vw]"
+          className="absolute bottom-0 left-1/2 z-10 aspect-square w-[140vw] -translate-x-1/2 sm:w-[80vw] lg:h-[88%] lg:w-auto"
         >
           <div
             className="relative h-full w-full"
             style={{
               maskImage:
-                'radial-gradient(ellipse 62% 78% at 50% 42%, #000 58%, transparent 100%)',
+                'linear-gradient(to top, transparent 0%, #000 30%), linear-gradient(to right, transparent 0%, #000 14%, #000 86%, transparent 100%)',
               WebkitMaskImage:
-                'radial-gradient(ellipse 62% 78% at 50% 42%, #000 58%, transparent 100%)',
+                'linear-gradient(to top, transparent 0%, #000 30%), linear-gradient(to right, transparent 0%, #000 14%, #000 86%, transparent 100%)',
+              maskComposite: 'intersect',
+              WebkitMaskComposite: 'source-in',
             }}
           >
             <Image
-              src="/images/aryan.jpeg"
-              alt="Portrait of Aryan Singh wearing glasses, a beige jacket and a dark scarf"
+              src="/images/aryan-cutout.png"
+              alt="Portrait of Aryan Singh wearing glasses, a black suit and tie"
               fill
               priority
               sizes="(min-width: 1024px) 34vw, 82vw"
-              className="object-cover object-top [filter:sepia(0.35)_saturate(1.25)_contrast(1.08)_brightness(0.95)]"
-            />
-            <div className="absolute inset-0 bg-primary/25 mix-blend-soft-light" aria-hidden="true" />
-            <div
-              className="absolute inset-x-0 bottom-0 h-1/3 bg-gradient-to-t from-background to-transparent"
-              aria-hidden="true"
+              className="object-contain object-bottom [filter:sepia(0.25)_saturate(1.15)_contrast(1.05)_drop-shadow(0_0_1.5px_rgba(232,148,58,0.95))_drop-shadow(0_0_10px_rgba(232,148,58,0.55))_drop-shadow(0_0_40px_rgba(232,148,58,0.3))]"
             />
           </div>
         </motion.div>
