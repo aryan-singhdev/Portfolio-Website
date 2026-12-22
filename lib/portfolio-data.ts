@@ -83,6 +83,7 @@ export const projects: Project[] = [
       'Upload a photo of a plant leaf and a machine learning image classifier identifies potential diseases in seconds.',
     tags: ['Python', 'Flask', 'Machine Learning', 'JavaScript'],
     image: '/images/project-plant.png',
+    liveUrl: 'https://plant-disease-prediction-5.onrender.com/',
     repoUrl: 'https://github.com/aryan-singhdev/Plant-Disease-Prediction',
   },
   {
