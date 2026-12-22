@@ -76,8 +76,8 @@ export function Hero() {
             }}
           >
             <Image
-              src="/images/aryan.jpeg"
-              alt="Portrait of Aryan Singh wearing glasses, a beige jacket and a dark scarf"
+              src="/images/aryan-github.jpg"
+              alt="Portrait of Aryan Singh wearing glasses, a black suit and tie"
               fill
               priority
               sizes="(min-width: 1024px) 34vw, 82vw"
