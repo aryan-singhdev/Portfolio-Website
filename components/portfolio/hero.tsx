@@ -83,7 +83,7 @@ export function Hero() {
               fill
               priority
               sizes="(min-width: 1024px) 34vw, 82vw"
-              className="object-contain object-bottom drop-shadow-[0_0_60px_rgba(232,148,58,0.25)] [filter:sepia(0.25)_saturate(1.15)_contrast(1.05)]"
+              className="object-contain object-bottom [filter:sepia(0.25)_saturate(1.15)_contrast(1.05)_drop-shadow(0_0_1.5px_rgba(232,148,58,0.95))_drop-shadow(0_0_10px_rgba(232,148,58,0.55))_drop-shadow(0_0_40px_rgba(232,148,58,0.3))]"
             />
           </div>
         </motion.div>
